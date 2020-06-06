@@ -5,8 +5,8 @@ Objetivos
 
 General:
 Aplicar nuestros  conocimientos en la creación de un Servidor FTP, con el fin de obtener un resultado positivo,
-esto se logrará mediante una investigación exhastiva
+esto se logrará mediante una investigación exhastiva.
 
 Específicos:
--Demostrar nuestros conocimientos en la realización del proyecto
+Demostrar nuestros conocimientos en la realización del proyecto
 -
