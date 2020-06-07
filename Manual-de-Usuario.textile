@@ -5,7 +5,7 @@ A continuación nuestro Manual de Usuario
 
 
 Parte Servidor.
-
+!https://www.google.com/search?q=imanebes&sxsrf=ALeKk03cFM08mwCzyv98nur1MQQqikmexQ:1591552442686&source=lnms&tbm=isch&sa=X&ved=2ahUKEwiZ-fLvovDpAhWRY98KHR1OB9IQ_AUoAXoECAsQAw&biw=1536&bih=754#imgrc=Gvm4ga9G16nblM(a)!
 En este se controla el paso de archivos del cliente.
 Para ello lo primero que hay que hacer es encender el servidor.
 Desde el servidor se puede agregar nuevos usuarios los cuales podrán interactuar desde el lado cliente con el sistema.
@@ -13,7 +13,5 @@ Desde el servidor se puede agregar nuevos usuarios los cuales podrán interactua
 Parte cliente.
 El cliente se loguea al sistema aquí el pondrá el ip del servidor al cual se conectara para poder guardar sus archivos.
 para ello el pone el ip del server y se conecta.
-
-
 
 
