@@ -1,3 +1,4 @@
+!https://www.1zoom.me/es/wallpaper/575380/z1439.5/3840x2400(ahha)!
 A continuación nuestro Manual de Usuario
 
 ***
@@ -5,8 +6,6 @@ A continuación nuestro Manual de Usuario
 
 
 Parte Servidor.
- http://myurl/image.png that should link to http://myurl/ should be written as !http://myurl/image.png!:http://myurl/.
-
 
 En este se controla el paso de archivos del cliente.
 Para ello lo primero que hay que hacer es encender el servidor.
