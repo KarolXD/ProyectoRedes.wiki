@@ -1,18 +1,41 @@
-! https://user-images.githubusercontent.com/37557451/83976654-8ceccf00-a8b8-11ea-92ff-79870179934f.jpg(ad)!
-
-
 A continuación nuestro Manual de Usuario
-
 
 
 Parte Servidor.
 
+!Imagenes de manual de usuario/servidor.png!
+https://github.com/KarolXD/ProyectoRedes/blob/master/Imagenes%20de%20manual%20de%20usuario/servidor.png
+
 En este se controla el paso de archivos del cliente.
-Para ello lo primero que hay que hacer es encender el servidor.
-Desde el servidor se puede agregar nuevos usuarios los cuales podrán interactuar desde el lado cliente con el sistema.
+Para ello lo primero que hay que hacer es encender el servidor dándole al botón Iniciar Servidor.
+
+!Imagenes de manual de usuario/Iniciar Servidor.png!
+https://github.com/KarolXD/ProyectoRedes/blob/master/Imagenes%20de%20manual%20de%20usuario/Iniciar%20Servidor.png
+
+Desde el servidor se puede agregar nuevos usuarios los cuales podrán interactuar desde el lado cliente con el sistema, para ello ir al botón agregar nuevo usuario y desde ahí se inserta el nuevo usuario el cual podrá acceder al servidor desde el lado cliente.
+
+!Imagenes de manual de usuario/Registro de personas.png!
+https://github.com/KarolXD/ProyectoRedes/blob/master/Imagenes%20de%20manual%20de%20usuario/Registro%20de%20personas.png
 
 Parte cliente.
-El cliente se loguea al sistema aquí el pondrá el ip del servidor al cual se conectara para poder guardar sus archivos.
-para ello el pone el ip del server y se conecta.
+El cliente se loguea para ello previamente tiene que que estar registrado del lado servidor.
+Una vez se haya logueado tiene que poner la ip del servidor y darle a conectar con el servidor para poder realizar el guardado de información.
+
+!Imagenes de manual de usuario/Colocar ip.png!
+https://github.com/KarolXD/ProyectoRedes/blob/master/Imagenes%20de%20manual%20de%20usuario/Colocar%20ip.png
+
+!Imagenes de manual de usuario/Ip.png!
+https://github.com/KarolXD/ProyectoRedes/blob/master/Imagenes%20de%20manual%20de%20usuario/Ip.png
+
+Una vez haya logrado la conexión con el servidor podrá subir archivos lo cual le saldrá la siguiente vista.
+
+!Imagenes de manual de usuario/cliente.png!
+https://github.com/KarolXD/ProyectoRedes/blob/master/Imagenes%20de%20manual%20de%20usuario/cliente.png
+
+Estando en esta vista solo tiene que especificar el tipo de archivo que subirá buscarlo y quedara guardado automáticamente en el directorio del usuario que se conecto. 
+
+https://github.com/KarolXD/ProyectoRedes/blob/master/Imagenes%20de%20manual%20de%20usuario/seleccion%20de%20archivo.png
+
+https://github.com/KarolXD/ProyectoRedes/blob/master/Imagenes%20de%20manual%20de%20usuario/subir%20archivo.png
 
 
