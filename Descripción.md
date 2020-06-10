@@ -11,4 +11,4 @@ esto se logrará mediante una investigación exhastiva
 Específicos:
 Demostrar nuestros conocimientos para la realización de un Servidor FTP
 Usar nuestros  conocimientos en la implementación de sockets
-Investigar sobre transferencias de archivos mediente java
+Investigar sobre transferencias de archivos mediante java
