@@ -1,4 +1,5 @@
-Como breve descripción, se abordarán algunas descripciones para el presente proyecto.
+Como breve descripción
+Se abordarán algunas descripciones para el presente proyecto.
 
 Como lo son:
 Historias de usuario
