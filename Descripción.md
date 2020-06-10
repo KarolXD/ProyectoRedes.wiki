@@ -1,6 +1,6 @@
 Descripción del proyecto:
 Este proyecto tiene como fin crear un servidor FTP, en el lenguaje de programación java, y gestor de base: Mysql
-con el fin de simular la transferencia de archivos, mediante sockets arquitectura cliente-Servidor
+con el fin de simular la transferencia de archivos, mediante sockets, usando el  modelo cliente-Servidor
 
 Objetivos
 
