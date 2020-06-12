@@ -9,7 +9,7 @@ Parte Servidor.
 
 
 En este se controla el paso de archivos provenientes del cliente.
-Para ello lo primero que hay que hacer es encender el servidor dándole  click en el botón Iniciar Servidor.
+Para ello lo primero que hay que hacer es encender el servidor dándole  click en el botón "Iniciar Servidor".
 Como podemos ver en la (figura 1.1)
 
 
@@ -22,7 +22,7 @@ Desde el servidor se podrán agregar nuevos usuarios los cuales podrán interact
 !https://github.com/KarolXD/ProyectoRedes/blob/master/Imagenes%20de%20manual%20de%20usuario/Registro%20de%20personas.png!
 
 Parte cliente.
-En esta vista inicial, se logra apreciar un pequeño formulario, donde el Cliente deberá ingresar sus credenciales válidas para  poder acceder a las siguientes vistas para ello previamente tiene que  estar registrado del lado servidor.(Figura 1.3)
+En esta vista inicial, se logra apreciar un pequeño formulario, donde el Cliente deberá ingresar sus credenciales válidas para  poder acceder a las siguientes vistas para ello previamente tiene que  estar registrado del lado servidor.Notese en la (Figura 1.3)
 
 #Figura 1.4
 !https://github.com/KarolXD/ProyectoRedes/blob/master/Imagenes%20de%20manual%20de%20usuario/Colocar%20ip.png!
@@ -43,8 +43,8 @@ Estando en la vista mostrada anteriormente, tendrá  que especificar el tipo de 
 
 
 
-Como podemos ver en la figura 1.6 el cliente elegirá el tipo de archivo que irá a subir, seguidamente dará click en el botón subir Archivo, de ese modo podrá seleccionar 1 archivo de su maquina , como podemos observar en la figura 1.7
-y finalmente le dará en el botón "Open", de ese modo, se guardará su archivo en su propio directorio especifico
+Como podemos ver en la figura 1.6 el cliente elegirá el tipo de archivo que irá a subir, seguidamente dará click en el botón "Subir Archivo", de ese modo podrá seleccionar 1 archivo de su maquina , como podemos observar en la figura 1.7
+y finalmente le dará en el botón "Abrir", de ese modo, se guardará su archivo en su propio directorio especifico
 
 
 #Figura 1.7
