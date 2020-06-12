@@ -27,9 +27,13 @@ Una vez haya logrado la conexión con el servidor podrá subir archivos lo cual 
 
 !https://github.com/KarolXD/ProyectoRedes/blob/master/Imagenes%20de%20manual%20de%20usuario/cliente.png!
 
-Estando en esta vista solo tiene que especificar el tipo de archivo que subirá buscarlo y quedara guardado automáticamente en el directorio del usuario que se conecto, abra un campo el cual el cliente podrá ponerle un nombre especifico al archivo o sino se guardara con el nombre original del archivo. 
+Estando en la vista mostrada anteriormente, tendrá  que especificar el tipo de archivo que subirá, y opcional mente agregarle un nombre especifico a el archivo que desea subir, en caso de dejar el campo vacío, el archivo se  guardará con el nombre original.
 
+#Figura 1.1
 !https://github.com/KarolXD/ProyectoRedes/blob/master/Imagenes%20de%20manual%20de%20usuario/seleccion%20de%20archivo.png!
+
+
+Como podemos ver en la figura 1.1 el cliente elegirá el tipo de archivo que irá a subir, seguidamente dará click en el botón subir Archivo, de ese modo podrá seleccionar 1 archivo de su maquina 
 
 !https://github.com/KarolXD/ProyectoRedes/blob/master/Imagenes%20de%20manual%20de%20usuario/subir%20archivo.png!
 
