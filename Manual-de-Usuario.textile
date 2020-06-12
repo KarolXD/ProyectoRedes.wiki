@@ -24,21 +24,25 @@ Parte cliente.
 El cliente se loguea para ello previamente tiene que que estar registrado del lado servidor.
 Una vez se haya logueado tiene que poner la ip del servidor y darle a conectar con el servidor para poder realizar el guardado de información. Notese en la (Figura 1.3)
 
+
+#Figura 1.4
 !https://github.com/KarolXD/ProyectoRedes/blob/master/Imagenes%20de%20manual%20de%20usuario/Colocar%20ip.png!
 
 !https://github.com/KarolXD/ProyectoRedes/blob/master/Imagenes%20de%20manual%20de%20usuario/Ip.png!
 
-Una vez haya logrado la conexión con el servidor podrá subir archivos lo cual le saldrá la siguiente vista.
+Una vez haya logrado la conexión con el servidor,(Notese en la figura 1.4)
+podrá subir archivos lo cual le saldrá la siguiente vista.
 
+#Figura 1.5
 !https://github.com/KarolXD/ProyectoRedes/blob/master/Imagenes%20de%20manual%20de%20usuario/cliente.png!
 
-Estando en la vista mostrada anteriormente, tendrá  que especificar el tipo de archivo que subirá, y opcional mente agregarle un nombre especifico a el archivo que desea subir, en caso de dejar el campo vacío, el archivo se  guardará con el nombre original.
+Estando en la vista mostrada anteriormente, tendrá  que especificar el tipo de archivo que subirá, y opcional mente agregarle un nombre especifico a el archivo que desea subir, en caso de dejar el campo vacío, el archivo se  guardará con el nombre original. Notese en la (Figura 1.5)
 
-#Figura 1.1
+#Figura 1.6
 !https://github.com/KarolXD/ProyectoRedes/blob/master/Imagenes%20de%20manual%20de%20usuario/seleccion%20de%20archivo.png!
 
 
-Como podemos ver en la figura 1.1 el cliente elegirá el tipo de archivo que irá a subir, seguidamente dará click en el botón subir Archivo, de ese modo podrá seleccionar 1 archivo de su maquina 
+Como podemos ver en la figura 1.6 el cliente elegirá el tipo de archivo que irá a subir, seguidamente dará click en el botón subir Archivo, de ese modo podrá seleccionar 1 archivo de su maquina 
 
 !https://github.com/KarolXD/ProyectoRedes/blob/master/Imagenes%20de%20manual%20de%20usuario/subir%20archivo.png!
 
