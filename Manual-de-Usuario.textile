@@ -3,21 +3,26 @@ A continuación nuestro Manual de Usuario
 
 Parte Servidor.
 
+#Figura 1.1
+
 !https://github.com/KarolXD/ProyectoRedes/blob/master/Imagenes%20de%20manual%20de%20usuario/servidor.png!
 
 
-En este se controla el paso de archivos del cliente.
+En este se controla el paso de archivos provenientes del cliente.
 Para ello lo primero que hay que hacer es encender el servidor dándole al botón Iniciar Servidor.
+Como podemos ver en la (figura 1.1)
 
+#Figura 1.2
 !https://github.com/KarolXD/ProyectoRedes/blob/master/Imagenes%20de%20manual%20de%20usuario/Iniciar%20Servidor.png!
 
-Desde el servidor se puede agregar nuevos usuarios los cuales podrán interactuar desde el lado cliente con el sistema, para ello ir al botón agregar nuevo usuario y desde ahí se inserta el nuevo usuario el cual podrá acceder al servidor desde el lado cliente.
+Desde el servidor se podrán agregar nuevos usuarios los cuales podrán interactuar desde el lado cliente con el sistema, para ello ir al botón agregar nuevo usuario y desde ahí se inserta el nuevo usuario el cual podrá acceder al servidor desde el lado cliente. Notese en la (Figura 1.2)
 
+#Figura 1.3
 !https://github.com/KarolXD/ProyectoRedes/blob/master/Imagenes%20de%20manual%20de%20usuario/Registro%20de%20personas.png!
 
 Parte cliente.
 El cliente se loguea para ello previamente tiene que que estar registrado del lado servidor.
-Una vez se haya logueado tiene que poner la ip del servidor y darle a conectar con el servidor para poder realizar el guardado de información.
+Una vez se haya logueado tiene que poner la ip del servidor y darle a conectar con el servidor para poder realizar el guardado de información. Notese en la (Figura 1.3)
 
 !https://github.com/KarolXD/ProyectoRedes/blob/master/Imagenes%20de%20manual%20de%20usuario/Colocar%20ip.png!
 
