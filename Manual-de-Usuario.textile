@@ -8,7 +8,7 @@ Parte Servidor.
 !https://github.com/KarolXD/ProyectoRedes/blob/master/Imagenes%20de%20manual%20de%20usuario/servidor.png!
 
 
-En este se controla el paso de archivos provenientes del cliente.
+En este apartado es donde se controla el paso de archivos provenientes del cliente.
 Para ello lo primero que hay que hacer es encender el servidor dándole  click en el botón "Iniciar Servidor".
 Como podemos ver en la (figura 1.1)
 
