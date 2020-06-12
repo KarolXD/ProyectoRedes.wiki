@@ -44,6 +44,7 @@ Estando en la vista mostrada anteriormente, tendrá  que especificar el tipo de 
 
 
 Como podemos ver en la figura 1.6 el cliente elegirá el tipo de archivo que irá a subir, seguidamente dará click en el botón subir Archivo, de ese modo podrá seleccionar 1 archivo de su maquina , como podemos observar en la figura 1.7
+y finalmente le dará en el botón "Open", de ese modo, se guardará su archivo en su propio directorio especifico
 
 
 #Figura 1.7
