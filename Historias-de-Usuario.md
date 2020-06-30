@@ -1,3 +1,9 @@
+![Historias de Usuario](https://github.com/KarolXD/ProyectoRedes/blob/master/Imagenes%20de%20manual%20de%20usuario/Historias%20de%20Usuario.png)
+
+
+
+
+
 YO COMO                      QUIERO PODER                        PARA ASI
 
 Cliente                registrarme en el sistema            poder tener acceso al sistema
