@@ -24,13 +24,7 @@ La carpeta de cada usuario esta asociada a este y se puede acceder haciendo uso 
 interfaz del cliente FTP. Adicionalmente, el cliente FTP debe tener la capacidad de
 enviar al servidor y recibir archivos de este (primer entregable).
 
-2. Modificar el servidor y el cliente FTP para realizar la transferencia de archivos de
-forma encriptada (segundo entregable). 
-3. Modificar el cliente FTP para que sea un proceso que apunte a una carpeta fija en el
-equipo del usuario y que dicho proceso se ejecute de forma permanente como un
-servicio. Adicionalmente, el proceso debe estar verificando de forma constante los
-archivos que han cambiado en dicha carpeta y realizar la transferencia automática al
-servidor (segundo entregable).
+
 
 
 Objetivos
